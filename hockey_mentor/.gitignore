@@ -1,0 +1,36 @@
+# env
+.env
+.env.local
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# venv
+venv/
+env/
+.venv/
+
+# streamlit
+.streamlit/secrets.toml
+
+# ide
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# os
+.DS_Store
+Thumbs.db
+
+# data / cache (if you add local data files later)
+data/raw/
+*.csv
+*.parquet
